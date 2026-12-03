@@ -1,0 +1,38 @@
+{
+    "name": "nesravomigarbi/einbuergerungstest-deutschland",
+    "description": "Official Einbürgerungstest / Leben in Deutschland question catalogue (460 questions) and Destatis naturalisation statistics 2025 as CSV.",
+    "type": "library",
+    "license": "CC-BY-4.0",
+    "keywords": [
+        "Einbürgerungstest",
+        "Leben in Deutschland",
+        "German citizenship test",
+        "naturalisation",
+        "BAMF",
+        "Destatis",
+        "open data",
+        "Germany",
+        "dataset"
+    ],
+    "homepage": "https://einbuergerungstest-pruefung.de/en/",
+    "authors": [
+        {
+            "name": "Nesra Vomigarbi",
+            "homepage": "https://einbuergerungstest-pruefung.de/en/",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "source": "https://github.com/nesravomigarbi/einbuergerungstest-deutschland-php",
+        "docs": "https://github.com/nesravomigarbi/einbuergerungstest-deutschland-php#readme",
+        "issues": "https://github.com/nesravomigarbi/einbuergerungstest-deutschland-php/issues"
+    },
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "NesraVomigarbi\\EinbuergerungstestDeutschland\\": "src/"
+        }
+    }
+}
